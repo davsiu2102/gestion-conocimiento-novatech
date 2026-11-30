@@ -64,7 +64,7 @@ def _cargar_recomendador() -> Recomendador:
     return Recomendador(_cargar_corpus())
 
 
-@st.cache_resource(show_spinner="Preparando el asistente...")
+@st.cache_resource(show_spinner="Preparando el chatbot...")
 def _cargar_chatbot() -> Chatbot:
     return Chatbot(_cargar_corpus())
 
@@ -151,7 +151,7 @@ st.caption(
 )
 
 resumen, clasificador_tab, recomendador_tab, chatbot_tab, grafo_tab = st.tabs(
-    ["Resumen", "Clasificador", "Recomendador", "Asistente", "Grafo"]
+    ["Resumen", "Clasificador", "Recomendador", "Chatbot", "Grafo"]
 )
 
 with resumen:
