@@ -155,16 +155,21 @@ particiones:
 
 | Modelo | Exactitud | Precisión | Recall | F1 |
 | --- | --- | --- | --- | --- |
-| Naive Bayes multinomial | 0.889 | 0.894 | 0.889 | 0.882 |
-| Naive Bayes complementario | 0.933 | 0.940 | 0.933 | 0.928 |
+| Naive Bayes multinomial | 0.911 | 0.915 | 0.911 | 0.908 |
+| Naive Bayes complementario | 0.956 | 0.958 | 0.933 | 0.955 |
 | **Regresión logística** | **0.956** | **0.958** | **0.956** | **0.955** |
 
-El sistema usa regresión logística. Los documentos del corpus mencionan
-conceptos de otras áreas, y Naive Bayes supone que las palabras son
-independientes: trata igual a "proyecto", que aparece en las cinco áreas, y a
-"ticket", que casi solo aparece en Soporte. La regresión logística aprende el
-peso de cada palabra, por lo que distingue mejor cuando las fronteras entre
-áreas no son limpias.
+La diferencia que importa está entre el Naive Bayes multinomial y los otros
+dos. Los documentos del corpus mencionan conceptos de otras áreas, y Naive
+Bayes supone que las palabras son independientes: trata igual a "proyecto",
+que aparece en las cinco áreas, y a "ticket", que casi solo aparece en
+Soporte.
+
+Entre el Naive Bayes complementario y la regresión logística hay un empate.
+Se conservó la regresión logística porque sus coeficientes expresan cuánto
+empuja cada palabra hacia un área frente a las demás, que es la lectura de la
+tabla de palabras decisivas, y porque ya estaba integrada en el resto del
+sistema.
 
 ## Resultados del recomendador
 
