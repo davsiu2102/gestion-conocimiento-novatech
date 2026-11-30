@@ -3,8 +3,8 @@
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-import pandas as pd
-import streamlit as st
+import pandas as pd  # pyright: ignore[reportMissingImports]
+import streamlit as st  # pyright: ignore[reportMissingImports]
 from sklearn.pipeline import Pipeline
 
 from chatbot import Chatbot
@@ -108,7 +108,8 @@ def _mostrar_tabla_documentos(tabla: pd.DataFrame) -> None:
         "clasificacion": "Acceso",
         "similitud": "Similitud",
     }
-    vista = tabla[columnas].rename(columns=nombres)
+    vista = tabla[columnas].copy()
+    vista = vista.rename(columns=nombres)
     if "Similitud" in vista.columns:
         vista["Similitud"] = vista["Similitud"].map(lambda valor: f"{valor:.1%}")
     st.dataframe(vista, hide_index=True, width="stretch")

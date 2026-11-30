@@ -2,13 +2,24 @@
 
 import argparse
 import html
+import importlib
 import re
 import webbrowser
 from pathlib import Path
 
 import networkx as nx
 import pandas as pd
-from pyvis.network import Network
+
+
+def Network(*args, **kwargs):
+    """Carga PyVis de forma diferida para no bloquear otros usos del módulo."""
+    try:
+        modulo_pyvis = importlib.import_module("pyvis.network")
+    except ImportError as exc:
+        raise RuntimeError(
+            "PyVis no está instalado. Instálalo con 'python -m pip install pyvis'."
+        ) from exc
+    return modulo_pyvis.Network(*args, **kwargs)
 
 if __package__:
     from .corpus import (
