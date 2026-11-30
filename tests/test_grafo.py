@@ -1,3 +1,5 @@
+import json
+import re
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -71,13 +73,24 @@ class ConstruirGrafoTests(unittest.TestCase):
             )
             contenido = salida.read_text(encoding="utf-8")
 
+        coincidencia = re.search(
+            r"nodes = new vis\.DataSet\((\[.*?\])\);",
+            contenido,
+        )
+        self.assertIsNotNone(coincidencia)
+        nodos_exportados = {
+            nodo["id"]: nodo for nodo in json.loads(coincidencia.group(1))
+        }
+
         self.assertEqual(contenido.count("<h1"), 1)
         self.assertIn("Grafo de conocimiento — Cliente externo", contenido)
         self.assertIn('id="mynetwork"', contenido)
         self.assertIn("neighbourhoodHighlight", contenido)
         self.assertIn("new vis.Network(container, data, options)", contenido)
-        for tipo, color in COLORES.items():
-            self.assertIn(f'"color": "{color}"', contenido)
+        for identificador, atributos in grafo.nodes(data=True):
+            nodo = nodos_exportados[identificador]
+            self.assertEqual(nodo["label"], atributos["label"])
+            self.assertEqual(nodo["color"], COLORES[atributos["kind"]])
 
 
 if __name__ == "__main__":

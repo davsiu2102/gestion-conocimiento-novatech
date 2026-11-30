@@ -74,7 +74,6 @@ def _cargar_modelo() -> Pipeline:
     return cargar_clasificador()
 
 
-@st.cache_data(show_spinner="Construyendo el grafo...")
 def _html_grafo(rol: str) -> str:
     grafo = construir_grafo(_cargar_corpus(), rol=rol)
     with TemporaryDirectory() as temporal:

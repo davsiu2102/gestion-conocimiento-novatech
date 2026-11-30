@@ -241,8 +241,14 @@ def guardar_visualizacion(
     visualizacion.neighborhood_highlight = True
     visualizacion.from_nx(grafo)
     for nodo in visualizacion.nodes:
-        tipo = nodo["kind"]
-        nodo["color"] = COLORES[tipo]
+        atributos = grafo.nodes[nodo["id"]]
+        tipo = atributos["kind"]
+        nodo.update(
+            label=atributos["label"],
+            kind=tipo,
+            group=tipo,
+            color=COLORES[tipo],
+        )
     visualizacion.set_options(
         """
         {
