@@ -1,0 +1,5 @@
+Retrospectiva del sprint. El equipo identificó qué funcionó bien, qué no y qué mejorar en el siguiente sprint. La sesión dura una hora, participa todo el equipo y no asiste el cliente, para que las personas puedan hablar con franqueza. El scrum master facilita la reunión y se enfoca en el proceso, no en el desempeño individual.
+
+Se acordó estimar mejor las historias de usuario y reducir las tareas no planeadas, que en este sprint consumieron cerca de la cuarta parte de la capacidad del equipo por atender tickets escalados desde soporte. Como acciones concretas se definió revisar en la planeación las historias que nadie sabe estimar y acordar con soporte una ventana fija para atender escalamientos.
+
+Las mejoras se agregan al backlog del proyecto con un responsable, y al inicio de la siguiente retrospectiva se revisa si se cumplieron: una retrospectiva sin seguimiento se vuelve una queja repetida. Los acuerdos que trascienden al equipo se escalan al líder de proyecto, y los aprendizajes que aplican a otros proyectos se registran como lección aprendida.

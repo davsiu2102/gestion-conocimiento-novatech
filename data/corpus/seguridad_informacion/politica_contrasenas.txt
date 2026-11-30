@@ -1,0 +1,5 @@
+Política de contraseñas. Toda contraseña debe tener al menos doce caracteres con mayúsculas, números y símbolos, y renovarse cada noventa días. El sistema no permite reutilizar ninguna de las últimas cinco contraseñas, y bloquea la cuenta de forma temporal después de cinco intentos fallidos. El bloqueo se libera solo a los treinta minutos o antes si el analista de seguridad lo autoriza.
+
+Es obligatorio activar la autenticación de dos factores en el correo y en los sistemas internos, así como en el acceso a los servidores de producción. El segundo factor se configura en una aplicación de autenticación en el teléfono del colaborador; el envío por mensaje de texto no se considera suficiente para los accesos administrativos.
+
+Está prohibido compartir contraseñas o guardarlas en texto plano, ya sea en un archivo, en una hoja de cálculo o en el código fuente. Para las credenciales que el equipo necesita compartir, se usa el gestor de secretos autorizado. Si un colaborador sospecha que su contraseña quedó expuesta, debe cambiarla de inmediato y reportarlo al área de Seguridad de la Información, que revisa los registros de acceso de la cuenta.

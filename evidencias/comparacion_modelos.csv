@@ -1,0 +1,4 @@
+Modelo,Exactitud,Precisión,Recall,F1
+Naive Bayes multinomial,0.911,0.915,0.911,0.908
+Naive Bayes complementario,0.956,0.96,0.956,0.954
+Regresión logística,0.956,0.958,0.956,0.955

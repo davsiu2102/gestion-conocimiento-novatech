@@ -1,0 +1,27 @@
+45 documentos cargados desde /home/claude/novatech-sgc/data/corpus
+
+       Área de conocimiento  Documentos  Caracteres promedio
+     Desarrollo de Software           9                 1072
+       Gestión de Proyectos           9                 1121
+           Recursos Humanos           9                 1134
+Seguridad de la Información           9                 1128
+         Soporte a Clientes           9                 1205
+
+Clasificación de la información:
+Nivel
+Interna         25
+Confidencial    16
+Pública          4
+
+Acceso por rol:
+                  Rol  Documentos visibles  Documentos ocultos
+      Cliente externo                    4                  41
+          Colaborador                   29                  16
+   Especialista de RH                   30                  15
+        Desarrollador                   32                  13
+Analista de seguridad                   34                  11
+    Agente de soporte                   30                  15
+    Líder de proyecto                   35                  10
+            Dirección                   45                   0
+
+6 documentos sin etiqueta en /home/claude/novatech-sgc/data/nuevos

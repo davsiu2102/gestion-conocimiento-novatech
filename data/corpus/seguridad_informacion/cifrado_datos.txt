@@ -1,0 +1,5 @@
+Estándar de cifrado de datos. La información fiscal de los clientes se cifra en reposo con AES y en tránsito con TLS. Esto cubre la base de datos de la plataforma, los respaldos, los archivos de comprobantes almacenados y cualquier copia que se genere para pruebas o para un reporte. Los equipos de cómputo del personal usan cifrado de disco completo.
+
+Las llaves de cifrado se resguardan en un gestor de secretos con acceso restringido, separado de la aplicación que las usa. Las llaves se rotan al menos una vez al año y de inmediato cuando se sospecha que quedaron expuestas. Ningún desarrollador tiene acceso a las llaves de producción, y las credenciales nunca se escriben en el código fuente ni en los archivos de configuración del repositorio.
+
+Ningún dato sensible puede viajar sin cifrar, lo que incluye el envío por correo y la transferencia a un proveedor. Cuando un cliente solicita información, se le entrega por la plataforma y no como archivo adjunto. Para los ambientes de prueba se usan datos enmascarados, de modo que la información fiscal real no salga de producción.

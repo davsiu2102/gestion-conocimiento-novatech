@@ -1,0 +1,5 @@
+Arquitectura de la plataforma SaaS. El sistema se compone de microservicios de facturación, inventarios y usuarios que se comunican por API. El servicio de facturación concentra la emisión y cancelación de comprobantes CFDI, el de inventarios administra productos y movimientos de almacén, y el de usuarios resuelve la autenticación y los permisos de cada cuenta de cliente.
+
+Los servicios corren en contenedores en la nube y comparten una base de datos PostgreSQL, con un esquema separado por servicio para que los cambios de uno no afecten a los demás. La comunicación entre servicios usa llamadas internas autenticadas, y las operaciones que pueden esperar, como el envío de correos y la generación de reportes, se procesan en una cola de trabajos.
+
+La arquitectura permite escalar cada componente de forma independiente: en temporada de cierre fiscal se agregan instancias del servicio de facturación sin tocar los demás. Todo cambio relevante en la arquitectura se documenta antes de implementarse y se revisa con el equipo de desarrollo, porque suele implicar migraciones de base de datos y ajustes en el pipeline de despliegue.

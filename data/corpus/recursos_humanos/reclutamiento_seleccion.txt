@@ -1,0 +1,5 @@
+Proceso de reclutamiento y selección. Recursos Humanos publica la vacante, filtra currículums y agenda entrevistas con el área solicitante. La vacante se publica primero de forma interna durante una semana, para dar oportunidad a los colaboradores que buscan un cambio de área o una promoción, y después se abre a candidatos externos.
+
+El proceso tiene tres etapas: una entrevista con Recursos Humanos, una evaluación técnica con el área solicitante y una entrevista final con el jefe del área. Para los puestos de desarrollo, la evaluación técnica incluye un ejercicio de código y una revisión de la experiencia del candidato con las tecnologías de la plataforma. Recursos Humanos informa al candidato el resultado de cada etapa dentro de los cinco días hábiles siguientes.
+
+El candidato seleccionado recibe una oferta laboral con sueldo, prestaciones y fecha de ingreso. Después firma su contrato e inicia la inducción. Recursos Humanos solicita los documentos de contratación y da de alta al colaborador en la nómina y en el seguro social antes de su primer día. El tiempo objetivo para cubrir una vacante es de treinta días hábiles desde su publicación.

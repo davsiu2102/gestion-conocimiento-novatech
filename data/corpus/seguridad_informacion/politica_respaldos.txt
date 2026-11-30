@@ -1,0 +1,5 @@
+Política de respaldos. Las bases de datos de la plataforma se respaldan cada noche y se guarda una copia cifrada fuera del centro de datos. Además del respaldo completo diario, durante el día se conservan los registros de transacciones, de modo que la información se pueda recuperar hasta el momento previo a una falla y no solo hasta la noche anterior.
+
+Los respaldos se conservan treinta días y cada mes se prueba su restauración. La prueba consiste en restaurar el respaldo en un ambiente aislado y verificar que la información esté completa; un respaldo que nunca se ha restaurado no se considera confiable. El resultado de la prueba se documenta y se revisa en la auditoría de seguridad.
+
+El respaldo es el principal control para mitigar la pérdida de información, tanto por falla técnica como por un incidente de seguridad. El acceso a los respaldos está restringido al analista de seguridad y al administrador de base de datos, y queda registrado. La política de respaldos se alinea con el plan de continuidad del negocio, que define en cuánto tiempo deben estar de vuelta los servicios.

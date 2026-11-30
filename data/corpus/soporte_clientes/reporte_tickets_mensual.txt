@@ -1,0 +1,5 @@
+Reporte mensual de soporte. Este mes se atendieron mil doscientos tickets, el noventa y cuatro por ciento dentro del SLA. El volumen creció respecto al mes anterior por la temporada de cierre fiscal, en la que los clientes emiten más comprobantes. El tiempo promedio de primera respuesta fue de una hora con cuarenta minutos y el de resolución, de seis horas.
+
+Los motivos más comunes fueron errores de timbrado y dudas de inventario. Los errores de timbrado concentraron casi una tercera parte de los tickets, y en la mayoría de los casos el certificado de sello digital estaba vencido. El seis por ciento de los tickets que incumplieron el SLA se concentró en dos días de intermitencia del servicio de timbrado, que se atendieron como incidente.
+
+Se agregaron quince artículos nuevos a la base de conocimiento para reducir tickets repetidos de clientes, entre ellos la guía de renovación del certificado de sello digital. El promedio de satisfacción del mes fue de cuatro punto seis. Para el siguiente mes el área se propone reducir los tickets de timbrado con un aviso automático al cliente cuando su certificado esté por vencer.

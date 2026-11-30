@@ -1,0 +1,5 @@
+Desarrollo de aplicaciones móviles. NovaTech construye apps para Android e iOS que consumen la API de la plataforma, con las que el cliente puede emitir una factura, consultar su inventario y revisar el estatus de sus comprobantes desde el teléfono. La app guarda en el dispositivo únicamente el token de sesión, nunca los datos fiscales del cliente.
+
+Antes de publicar en las tiendas, la app pasa por pruebas en dispositivos reales y una revisión de código. Las pruebas en dispositivos reales cubren las versiones de sistema operativo más usadas por los clientes y los tamaños de pantalla más comunes. También se valida el comportamiento sin conexión: la app debe avisar al usuario en lugar de cerrarse.
+
+Cada versión móvil se compila desde el pipeline de integración continua y se libera primero a un grupo reducido de clientes, para detectar fallas antes de la publicación general. Las tiendas de aplicaciones tardan en revisar cada envío, por lo que las liberaciones móviles se planean con una semana de holgura en el cronograma del proyecto.

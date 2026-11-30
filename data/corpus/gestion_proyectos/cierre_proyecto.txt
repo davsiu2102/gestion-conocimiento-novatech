@@ -1,0 +1,5 @@
+Acta de cierre del proyecto. El cliente aceptó todos los entregables y el proyecto terminó dentro del presupuesto. El cierre se formaliza con la firma del cliente sobre la lista de entregables y los criterios de aceptación definidos en el acta de constitución, incluyendo los cambios aprobados durante la ejecución.
+
+El líder de proyecto documentó las lecciones aprendidas, liberó al equipo y entregó la documentación final para el soporte posterior: arquitectura, manual de usuario, procedimientos de operación y la lista de pendientes menores acordados con el cliente. El equipo de soporte recibió una sesión de transferencia para poder atender los tickets del nuevo sistema desde el primer día.
+
+El cierre incluye el periodo de estabilización de un mes, durante el cual el equipo del proyecto apoya a soporte con los casos que requieren conocimiento del desarrollo. Al terminar ese periodo se libera la garantía y el sistema queda completamente a cargo del área de Soporte a Clientes. El expediente del proyecto se archiva con el acta, el cronograma final, las minutas y el reporte de lecciones aprendidas.

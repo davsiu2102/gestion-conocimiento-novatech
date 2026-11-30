@@ -1,0 +1,5 @@
+Política de control de accesos. Cada usuario recibe solo los permisos mínimos necesarios para su puesto. Los permisos se asignan por perfil y no de forma individual: un desarrollador, un agente de soporte y un líder de proyecto tienen perfiles distintos, y cualquier permiso adicional requiere una justificación por escrito del jefe del área.
+
+Los accesos a servidores y bases de datos se autorizan por el analista de seguridad y se revisan cada trimestre. En la revisión trimestral se compara la lista de accesos vigentes contra la plantilla de personal y los puestos actuales; los accesos que ya no corresponden se retiran. El acceso directo a la base de datos de producción se otorga de forma temporal y queda registrado.
+
+Al dar de baja a un colaborador, sus cuentas se desactivan el mismo día, lo que incluye el correo, los sistemas internos, el repositorio de código y los accesos a la nube. Recursos Humanos avisa al área de Seguridad de la Información con anticipación cuando conoce la fecha de salida. Un cambio de área también implica revisar los accesos, porque los permisos del puesto anterior deben retirarse.

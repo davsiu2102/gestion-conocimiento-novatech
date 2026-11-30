@@ -1,0 +1,5 @@
+Reporte de avance del proyecto. Al cierre del sprint tres, el proyecto lleva el sesenta por ciento de avance y va dentro del presupuesto. El avance se calcula sobre los entregables aceptados por el cliente, no sobre las horas trabajadas, para que el porcentaje refleje valor entregado y no esfuerzo.
+
+Se completaron dos entregables y uno se retrasó por un riesgo de integración: el sistema del cliente no expone el servicio que se había supuesto disponible, por lo que fue necesario desarrollar un componente intermedio. El riesgo estaba identificado en la matriz con probabilidad media, y su plan de mitigación se activó en cuanto se confirmó. El retraso es de una semana y no afecta la fecha de salida a producción.
+
+El líder de proyecto actualizó el cronograma con el cliente y reasignó la capacidad del siguiente sprint para recuperar el retraso. El reporte se entrega al cierre de cada sprint e incluye el avance por entregable, el estado del presupuesto, los riesgos abiertos y los acuerdos pendientes de la última minuta. Los puntos que requieren decisión del cliente se marcan de forma explícita.

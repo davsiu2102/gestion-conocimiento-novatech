@@ -1,0 +1,5 @@
+Estándares de código fuente. Todo el código se escribe con nombres descriptivos, funciones cortas y comentarios donde la lógica no es evidente. Los nombres de variables y funciones se escriben en inglés, mientras que los comentarios y la documentación del repositorio se escriben en español. Una función que pasa de cincuenta líneas se considera candidata a dividirse.
+
+Cada cambio se sube a una rama en GitHub y se integra solo después de una revisión de código por otro desarrollador. El revisor verifica que el cambio tenga pruebas, que no rompa la arquitectura de microservicios y que no introduzca deuda técnica sin documentarla. Un pull request no se aprueba si deja credenciales o tokens escritos en el código fuente.
+
+Se usa un linter para validar el formato antes de cada integración, de modo que la revisión de código se concentre en la lógica y no en el estilo. El equipo de desarrollo revisa los estándares cada semestre y cualquier desarrollador puede proponer un cambio mediante un pull request al repositorio de documentación.

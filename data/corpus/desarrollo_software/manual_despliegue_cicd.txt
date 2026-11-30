@@ -1,0 +1,5 @@
+Manual de despliegue CI/CD. Al aprobar un pull request, el pipeline compila el código, ejecuta las pruebas automatizadas y genera la imagen del contenedor. Cada imagen se etiqueta con el número de versión y el identificador del commit, de modo que siempre se puede saber qué código está corriendo en cada ambiente.
+
+El despliegue pasa primero por el ambiente de staging y después a producción. En staging se ejecutan las pruebas de extremo a extremo y se valida la migración de base de datos con una copia de los datos. El paso a producción requiere la aprobación del líder técnico y se programa fuera del horario de mayor uso de la plataforma, normalmente por la noche.
+
+Si una prueba falla, el despliegue se detiene y se notifica al desarrollador que subió el cambio. Cuando una versión ya en producción presenta una falla, se ejecuta el regreso a la versión anterior, que consiste en volver a desplegar la imagen previa; el procedimiento está probado y toma menos de quince minutos. Cada despliegue queda registrado con fecha, versión y responsable.

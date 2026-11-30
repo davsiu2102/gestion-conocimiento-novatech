@@ -1,0 +1,5 @@
+Registro de deuda técnica. Cuando el equipo de desarrollo toma un atajo en el código, lo documenta en el backlog técnico con su impacto en la arquitectura. Cada registro indica qué se hizo, por qué se tomó el atajo, qué riesgo implica dejarlo y cuál sería la solución correcta. Un atajo tomado para cumplir una fecha de cliente es aceptable; dejarlo sin documentar no lo es.
+
+En cada ciclo se reserva tiempo para refactorizar módulos, actualizar librerías y mejorar las pruebas del software. La práctica del equipo es dedicar alrededor del veinte por ciento de la capacidad del sprint a este trabajo, de modo que la deuda no crezca de forma indefinida. El líder técnico prioriza los registros según su riesgo y la frecuencia con que estorban al desarrollo.
+
+Las librerías con vulnerabilidades conocidas se actualizan con prioridad, en coordinación con el área de Seguridad de la Información. La deuda técnica también se reporta en la retrospectiva del sprint, porque muchas veces el atajo se tomó por una estimación optimista y eso es una lección aprendida que conviene registrar en el proyecto.

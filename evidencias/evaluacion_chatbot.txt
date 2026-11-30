@@ -1,0 +1,9 @@
+Banco de 18 preguntas
+
+  Documento correcto:  13/14 (92.9%)
+  Admite no saber:     4/4 (100.0%)
+  Filtraciones:        0 en 144 consultas (8 roles x 18 preguntas)
+
+  Casos fallidos:
+    ¿Quién aprueba el paso a producción?
+      -> no respondió

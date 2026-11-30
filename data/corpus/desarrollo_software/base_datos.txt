@@ -1,0 +1,5 @@
+Diseño de base de datos. Las tablas de facturas, productos e inventarios se modelan en PostgreSQL con llaves primarias y foráneas. El modelo está normalizado para evitar datos repetidos, y cada tabla incluye las columnas de fecha de creación y de última modificación, que sirven para auditoría y para los reportes de la plataforma.
+
+Los cambios al esquema se aplican con migraciones versionadas en el repositorio de código, nunca de forma manual sobre el servidor. Cada migración debe poder revertirse, y se prueba primero en el ambiente de staging con una copia de los datos. Las migraciones que bloquean tablas grandes se programan en la ventana de mantenimiento nocturna.
+
+El desarrollador debe crear índices para las consultas más frecuentes, como la búsqueda de facturas por RFC del receptor y por rango de fechas. Las consultas lentas se revisan cada mes con el plan de ejecución. La información fiscal de los clientes se almacena cifrada y los respaldos de la base de datos se realizan cada noche conforme a la política de respaldos.

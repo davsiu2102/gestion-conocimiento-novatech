@@ -1,0 +1,5 @@
+Acta de constitución del proyecto. Define el objetivo, el alcance, los entregables, el presupuesto y el cronograma del proyecto de implementación para el cliente. El apartado de alcance precisa también lo que queda fuera, porque es la parte que más discusiones evita más adelante: por ejemplo, si la migración de datos históricos está incluida o si la capacitación al usuario final se cobra aparte.
+
+Nombra al líder de proyecto y a los interesados, con el nivel de autoridad de cada uno: quién aprueba los entregables por parte del cliente, quién autoriza un cambio de alcance y quién recibe los reportes de avance. También establece los supuestos del proyecto y los criterios de aceptación con los que el cliente va a dar por bueno cada entregable.
+
+El acta se firma antes de iniciar el primer sprint y cualquier cambio posterior al alcance, al presupuesto o a las fechas requiere una solicitud de cambio aprobada por el cliente. El acta es el documento de referencia cuando surge una diferencia de expectativas, y se adjunta al expediente del proyecto junto con el cronograma y la matriz de riesgos.

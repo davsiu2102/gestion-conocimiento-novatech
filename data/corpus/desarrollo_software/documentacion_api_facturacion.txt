@@ -1,0 +1,5 @@
+Documentación de la API de facturación. La API REST de la plataforma SaaS permite timbrar comprobantes CFDI, cancelarlos y consultar su estatus. Los endpoints principales son el de emisión, que recibe los datos del comprobante y devuelve el folio fiscal; el de cancelación, que requiere el motivo conforme a las reglas del SAT; y el de consulta, que informa si el comprobante está vigente o cancelado.
+
+Cada petición usa autenticación con token y responde en formato JSON. El token se obtiene con las credenciales del cliente y tiene una vigencia de una hora. Los errores se devuelven con un código y un mensaje descriptivo: los más frecuentes son el certificado de sello digital vencido y el RFC del receptor mal formado. La API aplica un límite de peticiones por minuto para proteger la plataforma.
+
+Los endpoints están versionados y la API se publica mediante el pipeline de despliegue. Una versión se mantiene disponible al menos seis meses después de liberarse la siguiente, para que los clientes tengan tiempo de migrar. La documentación se genera desde el código y se publica junto con cada versión, incluyendo ejemplos de petición y respuesta para cada endpoint.

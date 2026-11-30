@@ -1,0 +1,5 @@
+Manual de usuario de la plataforma de facturación e inventarios. Explica al cliente cómo emitir una factura, cancelar un CFDI, registrar entradas de inventario y descargar reportes. Está organizado por módulo y empieza con la configuración inicial de la cuenta: datos fiscales de la empresa, carga del certificado de sello digital y registro de los usuarios que van a operar el sistema.
+
+El capítulo de facturación detalla cómo capturar un comprobante, agregar conceptos desde el catálogo de productos, elegir la forma y el método de pago y enviar la factura al correo del receptor. El capítulo de inventarios explica el alta de productos, los movimientos de entrada y salida y el ajuste por inventario físico. El de reportes muestra cómo filtrar por periodo y exportar la información.
+
+Incluye capturas de pantalla y una sección de solución de problemas comunes, donde se describen los mensajes de error más frecuentes y qué hacer en cada caso. El manual se actualiza con cada versión de la plataforma y está disponible en el portal de soporte. El agente de soporte se apoya en él durante la atención telefónica para guiar al cliente paso a paso.

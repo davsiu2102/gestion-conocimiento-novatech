@@ -1,0 +1,5 @@
+Metodología Scrum de NovaTech. Cada proyecto de implementación se divide en sprints de dos semanas. El equipo realiza planeación del sprint, reunión diaria, revisión y retrospectiva. La planeación define qué historias de usuario entran al sprint según la prioridad del backlog y la capacidad del equipo; la reunión diaria dura quince minutos y sirve para detectar impedimentos, no para reportar avance al jefe.
+
+El product owner prioriza el backlog y el scrum master elimina los impedimentos del equipo. En los proyectos de cliente, el líder de proyecto funge como enlace con el cliente y asegura que las decisiones del product owner estén alineadas con el acta de constitución. Una historia de usuario se considera terminada solo si pasó revisión de código, tiene pruebas y está desplegada en el ambiente de staging.
+
+La revisión del sprint se hace con el cliente presente y sobre el sistema funcionando, no sobre diapositivas. La retrospectiva es interna del equipo y de ella salen las mejoras al proceso. La velocidad del equipo, medida en puntos completados por sprint, se usa para estimar el resto del cronograma, y se recalcula cada tres sprints.

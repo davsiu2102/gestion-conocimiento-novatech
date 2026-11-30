@@ -1,0 +1,5 @@
+Cronograma del proyecto. El proyecto dura cuatro meses y se organiza en ocho sprints con hitos de análisis, desarrollo, pruebas y salida a producción. El hito de análisis cierra con el diseño aprobado; el de desarrollo, con la funcionalidad completa en staging; el de pruebas, con la aceptación del cliente; y el de salida a producción, con el sistema operando y el equipo de soporte capacitado.
+
+Cada hito tiene entregables y fechas de aprobación del cliente. El cronograma incluye también las dependencias que no dependen del equipo, como la entrega de información por parte del cliente y la disponibilidad de su personal para las pruebas de aceptación, porque son las que más retrasos han causado. Se reserva una holgura de dos semanas antes de la salida a producción.
+
+El cronograma se actualiza al cierre de cada sprint con la velocidad real del equipo, y cualquier cambio de fecha de un hito se tramita como solicitud de cambio con el cliente. La versión vigente se adjunta al reporte de avance, de modo que el cliente siempre vea la misma información que el equipo.

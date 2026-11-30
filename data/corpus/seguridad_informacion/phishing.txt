@@ -1,0 +1,5 @@
+Alerta de phishing. Se detectaron correos falsos que suplantan al banco y piden ingresar credenciales. Los correos llegan con un remitente parecido al verdadero, con un asunto que presiona al colaborador, como un supuesto bloqueo de cuenta, y con un enlace que lleva a una página idéntica a la real donde se piden usuario y contraseña.
+
+Ningún colaborador debe abrir enlaces o adjuntos sospechosos. Las señales a revisar son la dirección completa del remitente, las faltas de ortografía, la urgencia del mensaje y cualquier petición de credenciales o de datos bancarios: ni el banco ni el área de Seguridad de la Información piden una contraseña por correo. Ante la duda, lo correcto es no responder y reportar.
+
+Cualquier correo de phishing se reporta al equipo de seguridad de la información para bloquear al remitente. Si un colaborador ya ingresó sus credenciales en una página falsa, debe cambiar su contraseña de inmediato y avisar, porque se activa el procedimiento de respuesta a incidentes. La empresa realiza simulacros de phishing y los resultados definen quién requiere capacitación adicional.

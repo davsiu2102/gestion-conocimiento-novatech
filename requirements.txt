@@ -1,0 +1,16 @@
+# Sistema de gestion del conocimiento con IA - NovaTech Soluciones
+
+# Nucleo: corpus, clasificador, recomendador y chatbot
+scikit-learn>=1.4
+pandas>=2.0
+numpy>=1.26
+joblib>=1.3
+nltk>=3.8
+
+# Interfaz web y despliegue
+streamlit>=1.60
+
+# Grafo de conocimiento
+networkx>=3.2
+pyvis>=0.3.2
+rdflib>=7.0

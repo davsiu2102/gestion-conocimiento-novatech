@@ -1,0 +1,5 @@
+Encuesta de satisfacción del cliente. Al cerrar cada ticket se envía una encuesta breve sobre la rapidez y la calidad de la atención. La encuesta tiene tres preguntas con calificación de uno a cinco y un espacio para comentarios abiertos, y se responde desde el correo de cierre del ticket sin necesidad de entrar a la plataforma.
+
+El área de soporte revisa cada semana las calificaciones bajas y contacta al cliente para corregir la experiencia de servicio. Una calificación de uno o dos genera un seguimiento obligatorio por parte del líder del área, que revisa el historial del ticket y determina si hubo una falla de atención, un problema del sistema o una expectativa mal comunicada al cliente.
+
+El promedio de satisfacción se reporta cada mes junto con el cumplimiento del acuerdo de nivel de servicio, y la meta del área es mantenerse por arriba de cuatro punto cinco. Los comentarios abiertos se clasifican por tema y alimentan el plan de capacitación de los agentes y la lista de artículos que hacen falta en la base de conocimiento.

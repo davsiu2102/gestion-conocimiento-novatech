@@ -1,0 +1,5 @@
+Guion de atención telefónica. El agente de soporte saluda al cliente, confirma su número de cuenta y describe el problema en el ticket. El saludo incluye el nombre del agente y el de la empresa, y la confirmación de la cuenta sirve también para verificar que quien llama está autorizado a solicitar información, porque se trata de datos fiscales.
+
+Si la solución está en la base de conocimiento, la explica paso a paso, confirmando con el cliente en cada paso antes de continuar; si no, registra el ticket y da al cliente un folio de seguimiento. El agente evita el lenguaje técnico, no promete tiempos distintos a los del acuerdo de nivel de servicio y no pide nunca la contraseña del cliente, ya que ningún procedimiento la requiere.
+
+Cuando el cliente está molesto, el agente escucha sin interrumpir, reconoce la molestia, explica qué va a hacer y en cuánto tiempo, y ofrece el folio para dar seguimiento. Si la llamada requiere escalamiento, el agente lo informa antes de transferir y entrega el caso documentado. Al cerrar la llamada resume lo acordado y confirma el medio por el que el cliente recibirá la respuesta.

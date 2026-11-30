@@ -1,0 +1,5 @@
+Gestión de vulnerabilidades. Cada mes el analista de seguridad escanea los servidores en busca de vulnerabilidades y aplica los parches críticos en menos de siete días. El escaneo cubre los servidores, los contenedores de la plataforma y las librerías que usa el código, porque muchas vulnerabilidades llegan a través de dependencias y no del código propio.
+
+Las vulnerabilidades se clasifican por nivel de riesgo, considerando qué tan grave es la falla y qué tan expuesto está el componente afectado. Las de riesgo alto se atienden en menos de siete días, las de riesgo medio en treinta días y las de riesgo bajo se programan en el siguiente ciclo de mantenimiento. Cuando un parche no puede aplicarse de inmediato, se documenta una medida temporal que reduzca la exposición.
+
+Su corrección se verifica en la siguiente auditoría y en el escaneo del mes siguiente. La actualización de librerías se coordina con el equipo de desarrollo, porque suele requerir pruebas y un despliegue, y se registra en el backlog técnico junto con la deuda técnica. El reporte mensual de vulnerabilidades se entrega a la dirección con el estado de cada hallazgo.

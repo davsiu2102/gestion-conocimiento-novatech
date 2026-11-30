@@ -1,0 +1,5 @@
+Guía de control de versiones con Git. La rama principal siempre debe estar lista para despliegue: todo lo que se integra en ella pasó revisión de código y pruebas. Nadie trabaja directamente sobre la rama principal, y los cambios llegan a ella únicamente por pull request.
+
+Cada funcionalidad nueva se desarrolla en una rama propia y los commits llevan mensajes claros que explican qué cambia y por qué. El nombre de la rama incluye el tipo de cambio y una descripción corta, por ejemplo una rama de corrección para un error de timbrado. Las ramas se borran después de integrarse para mantener limpio el repositorio.
+
+Las versiones del software se etiquetan con versionado semántico: se incrementa el primer número cuando un cambio rompe la compatibilidad de la API, el segundo cuando se agrega funcionalidad compatible y el tercero cuando solo se corrigen errores. Cada etiqueta de versión se acompaña de una nota de liberación con la lista de cambios, que soporte usa para responder a los clientes.

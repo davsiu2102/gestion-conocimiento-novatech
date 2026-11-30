@@ -1,0 +1,5 @@
+Minuta de reunión de seguimiento. Asistieron el líder de proyecto, el equipo y el cliente. La reunión de seguimiento se realiza cada semana, dura una hora y sigue siempre la misma agenda: avance de los entregables, revisión de acuerdos anteriores, riesgos nuevos y temas que requieren decisión del cliente.
+
+Se revisaron los entregables del sprint, se acordó cambiar la fecha de la capacitación al usuario final y se asignaron responsables para cada acuerdo con su fecha compromiso. El cambio de fecha se registró como solicitud de cambio, porque mueve un hito del cronograma, y quedó pendiente la confirmación de la disponibilidad del personal del cliente para la nueva fecha.
+
+La minuta se envía dentro de las veinticuatro horas siguientes a todos los asistentes y se considera aceptada si nadie objeta en dos días hábiles. Los acuerdos pendientes se arrastran a la minuta siguiente hasta cerrarse, y los acuerdos que implican costo o cambio de fecha se reflejan en el cronograma y en el reporte de avance del proyecto.

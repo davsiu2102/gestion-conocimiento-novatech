@@ -1,0 +1,5 @@
+Estrategia de pruebas. El equipo de desarrollo escribe pruebas unitarias para cada función, pruebas de integración para la API y pruebas de extremo a extremo para los flujos principales. Los flujos que siempre se prueban de extremo a extremo son el registro de un cliente, la emisión de una factura, la cancelación de un CFDI y el alta de un producto en inventario.
+
+La cobertura mínima del código es del ochenta por ciento y el pipeline rechaza el cambio que la deje por debajo. Las pruebas unitarias no deben depender de la base de datos ni de servicios externos: cuando hace falta, se sustituyen por objetos simulados. Las pruebas de integración sí usan una base de datos de prueba, que se crea y se destruye en cada ejecución.
+
+Las pruebas se ejecutan en cada despliegue y también de forma nocturna sobre la rama principal, para detectar fallas que aparecen por cambios en las librerías. Cuando se corrige un error reportado por soporte, el desarrollador agrega primero una prueba que reproduce la falla, para asegurar que el mismo error no vuelva a presentarse.

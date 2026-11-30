@@ -1,0 +1,5 @@
+Procedimiento de respuesta a incidentes de seguridad. Ante un incidente, como malware o una fuga de información, el analista de seguridad contiene la amenaza, aísla los equipos afectados y preserva la evidencia. El reporte inicial puede venir de cualquier colaborador, del monitoreo de los servidores o de un aviso del cliente, y se registra con fecha, hora y descripción de lo detectado.
+
+El incidente se clasifica por severidad. Un incidente crítico, como el acceso no autorizado a datos fiscales de clientes o la indisponibilidad de la plataforma, se atiende de inmediato y se informa a la dirección dentro de la primera hora. Durante la contención no se apagan los equipos afectados, para no perder evidencia en la memoria, y se documenta cada acción que se toma.
+
+Después se erradica la causa, se restauran los servicios y se documenta el incidente. La restauración se hace desde los respaldos cuando hay pérdida o alteración de información. En los cinco días hábiles siguientes se elabora un informe con la causa raíz, el impacto y las acciones correctivas, y las lecciones del incidente se incorporan a la capacitación de seguridad del personal.

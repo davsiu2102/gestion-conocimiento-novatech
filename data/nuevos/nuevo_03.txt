@@ -1,0 +1,1 @@
+Se detectó un acceso no autorizado a un servidor; el analista de seguridad bloqueó la cuenta, cambió las contraseñas y revisó los registros de la auditoría.

@@ -1,0 +1,71 @@
+==========================================================================
+1. PREGUNTAS QUE EL REPOSITORIO SÍ RESPONDE
+==========================================================================
+
+Pregunta (Colaborador): ¿Cuántos días de vacaciones me tocan si llevo tres años?
+  Política de vacaciones de NovaTech. Todo colaborador con un año de antigüedad tiene derecho a doce días de vacaciones conforme a la Ley Federal del Trabajo. Los días aumentan con la antigüedad: catorce días al cumplir dos años, dieciséis al tercero, dieciocho al cuarto y veinte al quinto; a partir de ahí se suman dos días por cada cinco años de servicio. Además de los días, el colaborador recibe una prima vacacional del cincuenta por ciento sobre el salario del periodo.
+  → Política de vacaciones de NovaTech.
+  Fuente: Política de vacaciones — Recursos Humanos [Interna], párrafo 1 (similitud 0.360)
+
+Pregunta (Colaborador): Un cliente no puede timbrar su factura, ¿qué reviso?
+  Artículo de la base de conocimiento: error al timbrar factura. Si el cliente no puede timbrar su factura, el agente de soporte verifica que el certificado de sello digital esté vigente y que el RFC del receptor sea correcto. El síntoma que reporta el cliente suele ser un mensaje de error al momento de emitir, o una factura que queda en estatus pendiente sin obtener folio fiscal.
+  → Artículo de la base de conocimiento: error al timbrar factura.
+  Fuente: Error al timbrar factura — Soporte a Clientes [Interna], párrafo 1 (similitud 0.240)
+  También consultó: Preguntas frecuentes de clientes
+  (1 documento(s) relacionado(s) quedaron fuera por restricción de acceso)
+
+Pregunta (Colaborador): ¿En cuánto tiempo se debe atender un ticket crítico?
+  Acuerdo de nivel de servicio (SLA). Un ticket de prioridad crítica debe atenderse en una hora y resolverse en cuatro. Un ticket de prioridad alta se atiende en dos horas y se resuelve en ocho. Un ticket de prioridad media tiene un tiempo de respuesta de ocho horas y uno de prioridad baja, de veinticuatro horas. Los tiempos se cuentan en horario de servicio, de lunes a viernes, salvo los tickets críticos, que se atienden a cualquier hora.
+  → Un ticket de prioridad crítica debe atenderse en una hora y resolverse en cuatro.
+  Fuente: Acuerdo de nivel de servicio (SLA) — Soporte a Clientes [Pública], párrafo 1 (similitud 0.298)
+  También consultó: Procedimiento de atención de tickets, Matriz de escalamiento de tickets
+
+Pregunta (Colaborador): ¿Cuánto dura un sprint?
+  Metodología Scrum de NovaTech. Cada proyecto de implementación se divide en sprints de dos semanas. El equipo realiza planeación del sprint, reunión diaria, revisión y retrospectiva. La planeación define qué historias de usuario entran al sprint según la prioridad del backlog y la capacidad del equipo; la reunión diaria dura quince minutos y sirve para detectar impedimentos, no para reportar avance al jefe.
+  → La planeación define qué historias de usuario entran al sprint según la prioridad del backlog y la capacidad del equipo; la reunión diaria dura quince minutos y sirve para detectar impedimentos, no para reportar avance al jefe.
+  Fuente: Metodología Scrum — Gestión de Proyectos [Interna], párrafo 1 (similitud 0.184)
+  También consultó: Retrospectiva del sprint
+
+Pregunta (Colaborador): ¿Qué hago si recibo un correo sospechoso que me pide mi contraseña?
+  Ningún colaborador debe abrir enlaces o adjuntos sospechosos. Las señales a revisar son la dirección completa del remitente, las faltas de ortografía, la urgencia del mensaje y cualquier petición de credenciales o de datos bancarios: ni el banco ni el área de Seguridad de la Información piden una contraseña por correo. Ante la duda, lo correcto es no responder y reportar.
+  → Las señales a revisar son la dirección completa del remitente, las faltas de ortografía, la urgencia del mensaje y cualquier petición de credenciales o de datos bancarios: ni el banco ni el área de Seguridad de la Información piden una contraseña por correo.
+  Fuente: Alerta de phishing — Seguridad de la Información [Interna], párrafo 2 (similitud 0.330)
+  También consultó: Política de contraseñas
+
+==========================================================================
+2. PREGUNTAS QUE EL REPOSITORIO NO RESPONDE
+==========================================================================
+
+Pregunta (Colaborador): ¿Cuál es el precio de las acciones de NovaTech?
+  No encontré información sobre eso en el repositorio de NovaTech. Puedes intentar con otras palabras o revisar si el tema corresponde a alguna de las cinco áreas de conocimiento.
+
+Pregunta (Colaborador): ¿Quién ganó el mundial de 2022?
+  No encontré información sobre eso en el repositorio de NovaTech. Puedes intentar con otras palabras o revisar si el tema corresponde a alguna de las cinco áreas de conocimiento.
+
+==========================================================================
+3. LA MISMA PREGUNTA, DISTINTO ROL
+==========================================================================
+
+Pregunta (Analista de seguridad): ¿Qué vulnerabilidades de seguridad tenemos sin corregir?
+  Gestión de vulnerabilidades. Cada mes el analista de seguridad escanea los servidores en busca de vulnerabilidades y aplica los parches críticos en menos de siete días. El escaneo cubre los servidores, los contenedores de la plataforma y las librerías que usa el código, porque muchas vulnerabilidades llegan a través de dependencias y no del código propio.
+  → Gestión de vulnerabilidades.
+  Fuente: Gestión de vulnerabilidades — Seguridad de la Información [Confidencial], párrafo 1 (similitud 0.199)
+
+Pregunta (Agente de soporte): ¿Qué vulnerabilidades de seguridad tenemos sin corregir?
+  No encontré información que tu rol tenga permitido consultar. Hay 1 documento(s) relacionado(s) con acceso restringido; solicítalo al área correspondiente si lo necesitas.
+
+Pregunta (Cliente externo): ¿Qué vulnerabilidades de seguridad tenemos sin corregir?
+  No encontré información sobre eso en el repositorio de NovaTech. Puedes intentar con otras palabras o revisar si el tema corresponde a alguna de las cinco áreas de conocimiento.
+
+==========================================================================
+4. UN CLIENTE EXTERNO SOLO VE DOCUMENTACIÓN PÚBLICA
+==========================================================================
+
+Pregunta (Cliente externo): ¿Cómo cancelo un CFDI?
+  Documentación de la API de facturación. La API REST de la plataforma SaaS permite timbrar comprobantes CFDI, cancelarlos y consultar su estatus. Los endpoints principales son el de emisión, que recibe los datos del comprobante y devuelve el folio fiscal; el de cancelación, que requiere el motivo conforme a las reglas del SAT; y el de consulta, que informa si el comprobante está vigente o cancelado.
+  → La API REST de la plataforma SaaS permite timbrar comprobantes CFDI, cancelarlos y consultar su estatus.
+  Fuente: Documentación de la API de facturación — Desarrollo de Software [Pública], párrafo 1 (similitud 0.205)
+  También consultó: Preguntas frecuentes de clientes
+
+Pregunta (Cliente externo): ¿Cuánto me toca de aguinaldo?
+  No encontré información sobre eso en el repositorio de NovaTech. Puedes intentar con otras palabras o revisar si el tema corresponde a alguna de las cinco áreas de conocimiento.

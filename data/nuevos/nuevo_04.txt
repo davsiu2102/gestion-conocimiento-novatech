@@ -1,0 +1,1 @@
+Un cliente reporta que no puede cancelar una factura; el agente de soporte abre un ticket de prioridad alta y consulta la base de conocimiento.

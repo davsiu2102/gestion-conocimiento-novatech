@@ -1,0 +1,5 @@
+Informe de auditoría de seguridad. La auditoría revisó los registros de acceso, la configuración del firewall y el cumplimiento de la política de contraseñas. El alcance incluyó los servidores de producción, la base de datos de la plataforma y las cuentas de correo del personal, con corte al cierre del trimestre anterior.
+
+Se encontraron dos cuentas sin autenticación de dos factores y un servidor sin parches de seguridad. También se detectaron tres accesos a la base de datos de producción que no tenían autorización registrada, y un usuario dado de baja cuya cuenta en el repositorio de código seguía activa. Ningún hallazgo implicó fuga de información de clientes.
+
+Se definió un plan de remediación con responsable y fecha para cada hallazgo. Los hallazgos de riesgo alto se corrigen en menos de siete días y los de riesgo medio en el trimestre. El cumplimiento del plan se verifica en la siguiente auditoría, y los hallazgos que se repiten se escalan a la dirección. La auditoría se realiza cada trimestre y sus resultados alimentan la capacitación obligatoria de seguridad.
