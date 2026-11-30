@@ -240,6 +240,9 @@ def guardar_visualizacion(
     visualizacion.heading = ""
     visualizacion.neighborhood_highlight = True
     visualizacion.from_nx(grafo)
+    for nodo in visualizacion.nodes:
+        tipo = nodo["kind"]
+        nodo["color"] = COLORES[tipo]
     visualizacion.set_options(
         """
         {

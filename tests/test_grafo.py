@@ -4,7 +4,7 @@ from tempfile import TemporaryDirectory
 
 import pandas as pd
 
-from src.grafo import construir_grafo, guardar_visualizacion
+from src.grafo import COLORES, construir_grafo, guardar_visualizacion
 
 
 class ConstruirGrafoTests(unittest.TestCase):
@@ -76,6 +76,8 @@ class ConstruirGrafoTests(unittest.TestCase):
         self.assertIn('id="mynetwork"', contenido)
         self.assertIn("neighbourhoodHighlight", contenido)
         self.assertIn("new vis.Network(container, data, options)", contenido)
+        for tipo, color in COLORES.items():
+            self.assertIn(f'"color": "{color}"', contenido)
 
 
 if __name__ == "__main__":
