@@ -104,6 +104,7 @@ python src/clasificador.py --comparar
 
 # 5. Recomendador
 python src/recomendador.py --demo
+python src/recomendador.py --evaluar
 python src/recomendador.py --similares seguridad_informacion/politica_contrasenas
 python src/recomendador.py --buscar "no puedo timbrar una factura"
 
@@ -156,7 +157,7 @@ particiones:
 | Modelo | Exactitud | Precisión | Recall | F1 |
 | --- | --- | --- | --- | --- |
 | Naive Bayes multinomial | 0.911 | 0.915 | 0.911 | 0.908 |
-| Naive Bayes complementario | 0.956 | 0.958 | 0.933 | 0.955 |
+| Naive Bayes complementario | 0.956 | 0.960 | 0.956 | 0.954 |
 | **Regresión logística** | **0.956** | **0.958** | **0.956** | **0.955** |
 
 La diferencia que importa está entre el Naive Bayes multinomial y los otros

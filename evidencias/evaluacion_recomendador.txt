@@ -1,0 +1,18 @@
+Calidad de las recomendaciones sobre 45 documentos (rol: direccion)
+
+Proporci�n de recomendaciones de la misma �rea que el documento consultado:
+  La primera           0.889
+  Las tres primeras    0.844
+  Las cinco primeras   0.791
+
+Documentos cuyo vecino m�s cercano pertenece a otra �rea: 5
+                                           Documento consultado                                     Documento recomendado  Similitud
+    Arquitectura de la plataforma SaaS (Desarrollo de Software)   Manual de usuario de la plataforma (Soporte a Clientes)     0.2348
+               Dise�o de base de datos (Desarrollo de Software)       Pol�tica de respaldos (Seguridad de la Informaci�n)     0.2255
+             Registro de deuda t�cnica (Desarrollo de Software) Gesti�n de vulnerabilidades (Seguridad de la Informaci�n)     0.2439
+Documentaci�n de la API de facturaci�n (Desarrollo de Software)     Preguntas frecuentes de clientes (Soporte a Clientes)     0.2673
+     Est�ndar de cifrado de datos (Seguridad de la Informaci�n)          Dise�o de base de datos (Desarrollo de Software)     0.2168
+
+Estos casos cuentan como fallo en la m�trica, pero son recomendaciones
+correctas: conectan �reas que no se consultan entre s�, que es justo el
+problema de conocimiento que el sistema atiende.
