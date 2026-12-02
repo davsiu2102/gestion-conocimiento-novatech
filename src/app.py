@@ -22,7 +22,7 @@ from recomendador import Recomendador
 
 
 st.set_page_config(
-    page_title="NovaTech | Gestión del conocimiento",
+    page_title="VantageKM | Gestión del conocimiento",
     page_icon="N",
     layout="wide",
 )
