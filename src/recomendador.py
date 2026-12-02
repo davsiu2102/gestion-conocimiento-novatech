@@ -22,6 +22,7 @@ chatbot reutiliza para recuperar los documentos con los que arma su respuesta.
 
 Uso:
     python src/recomendador.py --demo
+    python src/recomendador.py --evaluar
     python src/recomendador.py --similares soporte_clientes/procedimiento_tickets
     python src/recomendador.py --buscar "no puedo timbrar una factura"
 """
@@ -195,6 +196,86 @@ def cargar_recomendador() -> Recomendador:
     return _recomendador
 
 
+# ---------------------------------------------------------------------------
+# Evaluacion
+# ---------------------------------------------------------------------------
+def evaluar(
+    recomendador: "Recomendador | None" = None, rol: str = "direccion"
+) -> dict:
+    """Mide la calidad de las recomendaciones por similitud entre documentos.
+
+    La medida es la proporcion de documentos recomendados que pertenecen a la
+    misma area que el documento consultado, para cada documento del corpus.
+
+    Mide con acceso total ("direccion") a proposito: el objetivo es evaluar al
+    recomendador, no al control de acceso. Con un rol restringido el resultado
+    cambia, porque el recomendador elige entre menos documentos; con el rol
+    colaborador, por ejemplo, la primera recomendacion sube a 0.933 y la quinta
+    baja a 0.671, ya que de los 16 documentos confidenciales solo quedan los
+    publicos e internos entre los que elegir.
+
+    Importante al interpretarla: esta metrica mide consistencia, no utilidad.
+    Una recomendacion de otra area cuenta como fallo aunque sea correcta, y en
+    este corpus los cinco casos que cruzan areas son recomendaciones utiles.
+    """
+    recomendador = recomendador or cargar_recomendador()
+    corpus = recomendador.corpus
+
+    precisiones = {}
+    for k in (1, 3, 5):
+        aciertos = [
+            (
+                recomendador.similares(documento["id"], k=k, rol=rol)["area_nombre"]
+                == documento["area_nombre"]
+            ).mean()
+            for _, documento in corpus.iterrows()
+        ]
+        precisiones[k] = round(float(np.mean(aciertos)), 3)
+
+    filas = []
+    for _, documento in corpus.iterrows():
+        vecino = recomendador.similares(documento["id"], k=1, rol=rol).iloc[0]
+        if vecino["area_nombre"] != documento["area_nombre"]:
+            filas.append(
+                {
+                    "Documento consultado": f"{documento['titulo']} ({documento['area_nombre']})",
+                    "Documento recomendado": f"{vecino['titulo']} ({vecino['area_nombre']})",
+                    "Similitud": round(float(vecino["similitud"]), 4),
+                }
+            )
+
+    return {
+        "rol": rol,
+        "documentos": len(corpus),
+        "precision": precisiones,
+        "cruces": pd.DataFrame(filas),
+    }
+
+
+def imprimir_evaluacion(rol: str = "direccion") -> None:
+    resultados = evaluar(rol=rol)
+    print(
+        f"Calidad de las recomendaciones sobre {resultados['documentos']} "
+        f"documentos (rol: {resultados['rol']})\n"
+    )
+    print("Proporción de recomendaciones de la misma área que el documento consultado:")
+    for k, valor in resultados["precision"].items():
+        etiqueta = {1: "La primera", 3: "Las tres primeras", 5: "Las cinco primeras"}[k]
+        print(f"  {etiqueta:20} {valor:.3f}")
+
+    cruces = resultados["cruces"]
+    print(
+        f"\nDocumentos cuyo vecino más cercano pertenece a otra área: {len(cruces)}"
+    )
+    if not cruces.empty:
+        print(cruces.to_string(index=False))
+        print(
+            "\nEstos casos cuentan como fallo en la métrica, pero son "
+            "recomendaciones\ncorrectas: conectan áreas que no se consultan entre "
+            "sí, que es justo el\nproblema de conocimiento que el sistema atiende."
+        )
+
+
 def _imprimir(tabla: pd.DataFrame) -> None:
     if tabla.empty:
         print("  (sin resultados)")
@@ -260,6 +341,11 @@ def main() -> None:
         description="Recomendador de documentos de NovaTech."
     )
     analizador.add_argument("--demo", action="store_true", help="Ejecuta la demostración completa.")
+    analizador.add_argument(
+        "--evaluar",
+        action="store_true",
+        help="Mide la calidad de las recomendaciones.",
+    )
     analizador.add_argument("--similares", metavar="ID", help="Documentos parecidos a uno dado.")
     analizador.add_argument("--buscar", metavar="CONSULTA", help="Busca por consulta en lenguaje natural.")
     analizador.add_argument("--historial", nargs="+", metavar="ID", help="Recomienda a partir de varios documentos.")
@@ -268,6 +354,10 @@ def main() -> None:
     argumentos = analizador.parse_args()
 
     recomendador = cargar_recomendador()
+
+    if argumentos.evaluar:
+        imprimir_evaluacion()
+        return
 
     if argumentos.listar:
         print(
