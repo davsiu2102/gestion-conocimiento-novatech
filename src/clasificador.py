@@ -77,9 +77,21 @@ def entrenar(corpus: pd.DataFrame | None = None, guardar: bool = True) -> Pipeli
 
 
 def cargar_clasificador() -> Pipeline:
-    """Devuelve el modelo guardado; si no existe, lo entrena."""
+    """Devuelve el modelo guardado; si no sirve o no existe, lo entrena.
+
+    El archivo guardado depende de la version de scikit-learn que lo escribio.
+    Al cambiar de version puede cargarse y aun asi fallar al predecir, por eso
+    se comprueba con una prediccion de prueba antes de devolverlo. Si falla, se
+    entrena de nuevo en memoria: el resultado es el mismo modelo, porque el
+    corpus y la semilla no cambian.
+    """
     if MODELO_PATH.is_file():
-        return joblib.load(MODELO_PATH)
+        try:
+            clasificador = joblib.load(MODELO_PATH)
+            clasificador.predict_proba(["prueba de compatibilidad"])
+            return clasificador
+        except Exception:
+            return entrenar(guardar=False)
     return entrenar()
 
 

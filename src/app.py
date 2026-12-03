@@ -115,6 +115,41 @@ def _mostrar_tabla_documentos(tabla: pd.DataFrame) -> None:
     st.dataframe(vista, hide_index=True, width="stretch")
 
 
+def _visor_documento(
+    id_documento: str,
+    permitidos: pd.DataFrame,
+    clave: str,
+) -> None:
+    """Muestra el contenido completo de un documento.
+
+    Solo busca dentro de los documentos permitidos para el rol activo, de modo
+    que el visor aplica el mismo control de acceso que el resto de la
+    aplicacion: un rol que no puede consultar un documento tampoco puede
+    leerlo aqui.
+    """
+    filas = permitidos[permitidos["id"] == id_documento]
+    if filas.empty:
+        st.warning(
+            "Tu rol no tiene acceso a este documento, por lo que no es "
+            "posible mostrar su contenido."
+        )
+        return
+
+    fila = filas.iloc[0]
+    st.caption(
+        f"{fila['area_nombre']} \u00b7 {fila['tipo']} \u00b7 "
+        f"Acceso {fila['clasificacion']}"
+    )
+    st.text(fila["texto"])
+    st.download_button(
+        "Descargar documento",
+        data=fila["texto"],
+        file_name=f"{id_documento.replace('/', '_')}.txt",
+        mime="text/plain",
+        key=f"descarga_{clave}",
+    )
+
+
 corpus = _cargar_corpus()
 roles = list(ROLES)
 
@@ -166,6 +201,23 @@ with resumen:
         ["titulo", "area_nombre", "tipo", "clasificacion"]
     ].sort_values(["area_nombre", "titulo"])
     _mostrar_tabla_documentos(listado)
+
+    st.divider()
+    st.markdown("#### Leer un documento")
+    if visibles.empty:
+        st.info("Tu rol no tiene documentos disponibles para leer.")
+    else:
+        indice_visibles = visibles.set_index("id")
+        documento_elegido = st.selectbox(
+            "Elige un documento",
+            indice_visibles.index.tolist(),
+            format_func=lambda id_doc: (
+                f"{indice_visibles.loc[id_doc, 'titulo']} \u00b7 "
+                f"{indice_visibles.loc[id_doc, 'area_nombre']}"
+            ),
+            key="documento_resumen",
+        )
+        _visor_documento(documento_elegido, visibles, "resumen")
 
 with clasificador_tab:
     st.subheader("Clasificación de documentos nuevos")
@@ -232,6 +284,75 @@ with clasificador_tab:
                     "La predicción propone un área; no asigna automáticamente "
                     "un nivel de confidencialidad ni publica el documento."
                 )
+
+        st.divider()
+        st.markdown("#### Clasificar un documento nuevo")
+        st.write(
+            "Sube un archivo .txt o pega el texto de un documento y el modelo "
+            "propondrá el área a la que pertenece."
+        )
+
+        with st.form("form_documento_nuevo"):
+            archivo_subido = st.file_uploader(
+                "Archivo .txt",
+                type=["txt"],
+                accept_multiple_files=False,
+            )
+            texto_pegado = st.text_area(
+                "O pega el texto aquí",
+                height=180,
+                placeholder=(
+                    "Ej. Procedimiento para atender un ticket de prioridad alta..."
+                ),
+            )
+            clasificar_nuevo = st.form_submit_button(
+                "Clasificar este documento",
+                type="primary",
+            )
+
+        if clasificar_nuevo:
+            if archivo_subido is not None:
+                texto_nuevo = archivo_subido.getvalue().decode(
+                    "utf-8", errors="replace"
+                )
+            else:
+                texto_nuevo = texto_pegado
+            texto_nuevo = texto_nuevo.strip()
+
+            if len(texto_nuevo) < 80:
+                st.warning(
+                    "El texto es demasiado corto para clasificarlo con sentido. "
+                    "Pega al menos un párrafo completo."
+                )
+                st.session_state.pop("resultado_documento_nuevo", None)
+            else:
+                prediccion = clasificar_textos(
+                    [texto_nuevo],
+                    clasificador=_cargar_modelo(),
+                ).iloc[0]
+                st.session_state["resultado_documento_nuevo"] = {
+                    "area": prediccion["area_nombre"],
+                    "confianza": float(prediccion["confianza"]),
+                    "segunda": prediccion["segunda_opcion"],
+                }
+
+        resultado_nuevo = st.session_state.get("resultado_documento_nuevo")
+        if resultado_nuevo:
+            columnas_nuevo = st.columns(3)
+            columnas_nuevo[0].metric("Área sugerida", resultado_nuevo["area"])
+            columnas_nuevo[1].metric(
+                "Confianza", f"{resultado_nuevo['confianza']:.0%}"
+            )
+            columnas_nuevo[2].metric(
+                "Segunda opción", resultado_nuevo["segunda"]
+            )
+            st.caption(
+                "El documento no se guarda en el repositorio. El corpus es la "
+                "base de todas las métricas del sistema, así que agregarle "
+                "documentos desde la interfaz haría que dejaran de ser "
+                "reproducibles. Guardarlo requeriría una base de datos."
+            )
+
 
 with recomendador_tab:
     st.subheader("Encuentra conocimiento relacionado")
@@ -310,7 +431,9 @@ with chatbot_tab:
                 {"pregunta": pregunta, "resultado": resultado}
             )
 
-    for turno in st.session_state.get("historial_chat", []):
+    for indice_turno, turno in enumerate(
+        st.session_state.get("historial_chat", [])
+    ):
         with st.chat_message("user"):
             st.write(turno["pregunta"])
         with st.chat_message("assistant"):
@@ -322,6 +445,15 @@ with chatbot_tab:
             if not fuentes.empty:
                 st.markdown("**Fuentes consultadas**")
                 _mostrar_tabla_documentos(fuentes)
+                for fuente in fuentes.itertuples():
+                    with st.expander(
+                        f"Leer el documento: {fuente.titulo}"
+                    ):
+                        _visor_documento(
+                            fuente.id_documento,
+                            visibles,
+                            f"chat_{indice_turno}_{fuente.id_documento}",
+                        )
             relacionados = resultado.get("relacionados", pd.DataFrame())
             if not relacionados.empty:
                 st.markdown("**También te puede interesar**")
