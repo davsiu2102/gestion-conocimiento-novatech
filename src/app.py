@@ -145,7 +145,7 @@ if st.session_state.get("rol_activo") != rol:
 
 visibles = filtrar_por_rol(corpus, rol)
 
-st.title("Gestión del conocimiento")
+st.title(" VantageKM - Gestión del conocimiento")
 st.caption(
     "Consulta, clasifica y relaciona el conocimiento de NovaTech desde un solo lugar."
 )
